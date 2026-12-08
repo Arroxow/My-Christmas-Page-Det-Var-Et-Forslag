@@ -19,3 +19,28 @@ html {
     background: var(--background);
     color: var(--main);
 }
+
+body {
+    width: auto;
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+header {
+    background: white;
+}
+
+main {
+    background: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 2em;
+}
+
+footer {
+    background: white;
+}
