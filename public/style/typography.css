@@ -1,0 +1,43 @@
+/* Generert av PM > Typografi. Endre typografien i PM og bruk «Oppdater prosjekt». */
+
+h1 {
+    font-family: "Valley Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    font-family: "Valley Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 2rem;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h3 {
+    font-family: "Valley Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.75rem;
+    font-weight: 700;
+    font-style: normal;
+}
+
+p {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+a {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.25rem;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}

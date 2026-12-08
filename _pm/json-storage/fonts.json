@@ -1,0 +1,75 @@
+{
+  "dirty": false,
+  "fonts": [
+    {
+      "id": "font-7f649473-eb31-42b7-ac84-a2b230deae83",
+      "target": "h1",
+      "linkHtml": "<link href=\"https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap\" rel=\"stylesheet\">",
+      "href": "https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap",
+      "cssSnippet": "  font-family: \"Valley Sans\", sans-serif;\n  font-optical-sizing: auto;\n  font-weight: <weight>;\n  font-style: normal;",
+      "fontFamily": "\"Valley Sans\", sans-serif",
+      "opticalSizing": "auto",
+      "weight": 700,
+      "fontSize": "2.5rem",
+      "style": "normal",
+      "variationSettings": "",
+      "pendingDelete": false
+    },
+    {
+      "id": "font-0087cd60-0fb0-4c54-b429-cf598ac454e7",
+      "target": "h2",
+      "linkHtml": "<link href=\"https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap\" rel=\"stylesheet\">",
+      "href": "https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap",
+      "cssSnippet": "  font-family: \"Valley Sans\", sans-serif;\n  font-optical-sizing: auto;\n  font-weight: <weight>;\n  font-style: normal;",
+      "fontFamily": "\"Valley Sans\", sans-serif",
+      "opticalSizing": "auto",
+      "weight": 700,
+      "fontSize": "2rem",
+      "style": "normal",
+      "variationSettings": "",
+      "pendingDelete": false
+    },
+    {
+      "id": "font-b420033f-a9a5-4c53-86e1-286e0faaf60e",
+      "target": "h3",
+      "linkHtml": "<link href=\"https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap\" rel=\"stylesheet\">",
+      "href": "https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap",
+      "cssSnippet": "  font-family: \"Valley Sans\", sans-serif;\n  font-optical-sizing: auto;\n  font-weight: <weight>;\n  font-style: normal;",
+      "fontFamily": "\"Valley Sans\", sans-serif",
+      "opticalSizing": "auto",
+      "weight": 700,
+      "fontSize": "1.75rem",
+      "style": "normal",
+      "variationSettings": "",
+      "pendingDelete": false
+    },
+    {
+      "id": "font-fb32227a-d981-4762-bd9d-8f1bc6f506b9",
+      "target": "p",
+      "linkHtml": "<link href=\"https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap\" rel=\"stylesheet\">",
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap",
+      "cssSnippet": "  font-family: \"Open Sans\", sans-serif;\n  font-optical-sizing: auto;\n  font-weight: <weight>;\n  font-style: normal;\n  font-variation-settings:\n    \"wdth\" 100;",
+      "fontFamily": "\"Open Sans\", sans-serif",
+      "opticalSizing": "auto",
+      "weight": 700,
+      "fontSize": "1.5rem",
+      "style": "normal",
+      "variationSettings": "\"wdth\" 100",
+      "pendingDelete": false
+    },
+    {
+      "id": "font-f9e05d6e-fbaf-4aad-ad38-6c45247f4433",
+      "target": "a",
+      "linkHtml": "<link href=\"https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap\" rel=\"stylesheet\">",
+      "href": "https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap",
+      "cssSnippet": "  font-family: \"Open Sans\", sans-serif;\n  font-optical-sizing: auto;\n  font-weight: <weight>;\n  font-style: normal;\n  font-variation-settings:\n    \"wdth\" 100;",
+      "fontFamily": "\"Open Sans\", sans-serif",
+      "opticalSizing": "auto",
+      "weight": 700,
+      "fontSize": "1.25rem",
+      "style": "normal",
+      "variationSettings": "\"wdth\" 100",
+      "pendingDelete": false
+    }
+  ]
+}

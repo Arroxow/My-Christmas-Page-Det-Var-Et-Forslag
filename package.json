@@ -1,0 +1,25 @@
+{
+    "name": "express-simple-template",
+    "version": "0.0.1",
+    "description": "En mal for enkel Express-side i node.js",
+    "type": "module",
+    "scripts": {
+        "start": "nodemon app.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/HOP-IT-og-ITM/node-express-simple-template.git"
+    },
+    "author": "Egil Johnsen Dahle",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "express": "^5.2.1",
+        "from": "^0.1.7",
+        "fs": "^0.0.1-security",
+        "path": "^0.12.7",
+        "ws": "^8.21.3"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.0"
+    }
+}

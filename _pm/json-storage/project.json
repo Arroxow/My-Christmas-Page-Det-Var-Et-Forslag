@@ -1,0 +1,22 @@
+{
+  "title": "Basic PM setup",
+  "nextTicketNumber": 4,
+  "tickets": [
+    {
+      "id": "PM-3",
+      "title": "Test",
+      "description": "Story",
+      "criteria": [
+        {
+          "text": "Kriterie",
+          "done": true
+        }
+      ],
+      "status": "backlog",
+      "priority": "P0",
+      "size": "XL",
+      "startDate": "2026-09-05",
+      "endDate": "2026-09-08"
+    }
+  ]
+}

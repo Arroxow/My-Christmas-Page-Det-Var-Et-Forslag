@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="no">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PM Project</title>
+    <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style/pm.css">
+    <script type="module" src="/pm/script/pm.js" defer></script>
+    <!-- pm-design-styles:start -->
+    <link rel="stylesheet" href="/style/colors.css">
+    <link rel="stylesheet" href="/style/typography.css">
+    <!-- pm-design-styles:end -->
+</head>
+
+<body>
+    <header>
+        <div class="project-title-wrap">
+            <input id="project-title" class="project-title" value="PM Project" aria-label="Prosjektnavn">
+        </div>
+        <div class="save-state" id="save-state"></div>
+    </header>
+
+    <nav class="tabs" aria-label="Prosjektvisninger">
+        <button class="tab is-active" data-view="kanban">Kanban</button>
+        <button class="tab" data-view="backlog">Backlog</button>
+        <button class="tab" data-view="roadmap">Roadmap</button>
+        <button class="tab" data-view="colors">Farger</button>
+        <button class="tab" data-view="typography">Typografi</button>
+        <button class="new-ticket" id="new-ticket">+ Ny ticket</button>
+    </nav>
+
+    <main id="app" class="app"></main>
+
+    <aside id="ticket-drawer" class="ticket-drawer" aria-hidden="true">
+        <div class="drawer-header">
+            <div>
+                <div class="ticket-id" id="drawer-ticket-id"></div>
+                <h2 id="drawer-title-heading">Ticket</h2>
+            </div>
+            <button class="icon-button" id="close-drawer" aria-label="Lukk">×</button>
+        </div>
+
+        <div class="drawer-body">
+            <label class="field field-wide">
+                <span>Tittel</span>
+                <input id="ticket-title" type="text">
+            </label>
+
+            <label class="field field-wide">
+                <span>User story / spesifikasjon</span>
+                <textarea id="ticket-description" rows="7" placeholder="Som bruker ønsker jeg ..."></textarea>
+            </label>
+
+            <div class="field field-wide">
+                <span>Kriterier</span>
+                <div id="criteria-list" class="criteria-list"></div>
+                <button class="secondary-button" id="add-criterion" type="button">+ Kriterium</button>
+            </div>
+
+            <div class="field-grid">
+                <label class="field">
+                    <span>Status</span>
+                    <select id="ticket-status"></select>
+                </label>
+                <label class="field">
+                    <span>Prioritet</span>
+                    <select id="ticket-priority"></select>
+                </label>
+                <label class="field">
+                    <span>Størrelse</span>
+                    <select id="ticket-size"></select>
+                </label>
+                <label class="field">
+                    <span>Start</span>
+                    <input id="ticket-start" type="date">
+                </label>
+                <label class="field">
+                    <span>Slutt</span>
+                    <input id="ticket-end" type="date">
+                </label>
+            </div>
+        </div>
+
+        <div class="drawer-footer">
+            <button class="danger-button" id="delete-ticket" type="button">Slett</button>
+            <button class="secondary-button" id="export-svg" type="button">Eksporter SVG</button>
+        </div>
+    </aside>
+
+    <div id="drawer-backdrop" class="drawer-backdrop"></div>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+{
+  "dirty": false,
+  "colors": [
+    {
+      "id": "color-278c72c9-7052-4369-8865-d565e730cd3e",
+      "name": "main",
+      "variable": "--main",
+      "hex": "#7477B1",
+      "pendingDelete": false
+    },
+    {
+      "id": "color-d2784eeb-07ce-44a1-8372-a61da1556373",
+      "name": "background",
+      "variable": "--background",
+      "hex": "#161616",
+      "pendingDelete": false
+    },
+    {
+      "id": "color-89a71340-ac41-4344-b605-50c08af237d2",
+      "name": "cta",
+      "variable": "--cta",
+      "hex": "#EE3737",
+      "pendingDelete": false
+    },
+    {
+      "id": "color-42cbc14f-1f26-4f56-9df8-47d8d752ae3a",
+      "name": "accent-main",
+      "variable": "--accent-main",
+      "hex": "#A97C7D",
+      "pendingDelete": false
+    },
+    {
+      "id": "color-b8f26386-5fc1-486e-b0cf-36367ff810f9",
+      "name": "accent-background",
+      "variable": "--accent-background",
+      "hex": "#000459",
+      "pendingDelete": false
+    }
+  ]
+}
